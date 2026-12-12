@@ -65,11 +65,17 @@ The solution demonstrates how voice-based AI and workflow automation can support
 - Order record organisation.
 - Administrative workload reduction.
 
-8. Testing and Implementation Evidence
+8. Project Demonstration
 
-Project screenshots and available demonstration materials will be added to this repository.
+A video walkthrough of the Mama Tee's Kitchen AI Voice Ordering Assistant is available below.
 
-Implementation status and testing outcomes will be documented according to the available workflow evidence.
+**Loom Video Demonstration:**
+
+"Watch the Mama Tee's Kitchen AI Voice Ordering Assistant" (https://www.loom.com/share/b991926ec49b4f269e4a2c56c6285ba4)
+
+The demonstration provides a walkthrough of the project and its automation concept.
+
+Evidence available: Loom video demonstration.
 
 9. Future Development Opportunities
 
@@ -91,4 +97,5 @@ It represents an application of intelligent automation in customer engagement an
 
 Project Category: Conversational AI | Voice Automation | Business Process Automation
 
-Developer: Michael Bamidele Alabi
+
+**Developer: Michael Bamidele Alabi**
