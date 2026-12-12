@@ -88,11 +88,25 @@ The project demonstrates the potential of intelligent automation to support:
 - Automated communication.
 - Administrative process improvement.
 
-9. Implementation Evidence
+9. Project Demonstration & Implementation Evidence
 
-Project implementation evidence will include workflow screenshots and a video demonstration.
+The project is supported by workflow screenshots and a video walkthrough demonstrating its design and implementation.
 
-These materials will illustrate the system architecture, connected applications and workflow configuration.
+**Video Demonstration**
+
+"Watch the Dr. AMB Medical Clinic AI Receptionist – Loom Demonstration" (https://www.loom.com/share/493262035c8d4cf4ba04077e2014f9e4)
+
+Workflow Screenshots
+
+"View Project Screenshots" (./screenshots/)
+
+The screenshots provide visual evidence of the workflow configuration and connected application components.
+
+Available Evidence:
+
+- Project workflow screenshots.
+- Loom video demonstration.
+- Technical project documentation.
 
 10. Further Development Opportunities
 
